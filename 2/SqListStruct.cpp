@@ -7,3 +7,12 @@ typedef struct {
     ElemType data[Maxsize];
     int length;
 }SqList;
+//初始化
+void InitList(SqList &L) {
+    L.length=0;
+}
+int main() {
+    SqList L;
+    InitList(L);
+    return 0;
+}
